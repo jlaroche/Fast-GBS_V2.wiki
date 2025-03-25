@@ -189,7 +189,7 @@ Below is an example of parameter file included in Fast-GBS pipeline. Here we sep
 	LOGFILE=logfile_fastgbs.log
 
 	; FLOWCELL INFORMATION 
-	FLOWCELL=ULYSSE HOMER HADES 
+	FLOWCELL=HADES HOMER ULYSSE
 
 	; LANES INFORMATION
 	HADES_LANES=1 2
