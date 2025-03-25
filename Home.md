@@ -192,9 +192,10 @@ Below is an example of parameter file included in Fast-GBS pipeline. Here we sep
 	FLOWCELL=ULYSSE HOMER HADES 
 
 	; LANES INFORMATION
-	ULYSSE_LANES=5 6
-	HOMER_LANES=3 4
 	HADES_LANES=1 2
+	HOMER_LANES=3 4
+	ULYSSE_LANES=5 6
+	
 ```
 ***
 2- The parameters used in Fast-GBS pipeline is different for each sequencing technology and sequence types (single- or paired-end). Please select the right technology and sequence type.
