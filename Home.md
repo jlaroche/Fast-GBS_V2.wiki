@@ -529,9 +529,9 @@ Just check in the log file to see what happen during the cutadapt step. If all t
 ---
 # Workshops
 
-[Fast-GBS Workshop](https://bitbucket.org/jerlar73/soyagen-bioinformatics-workshop-1/)
+[Fast-GBS Workshop](https://github.com/jlaroche/Fast-GBS_V2/tree/master/Fast-GBS_Workshop)
 
-[NGS Data Workshop](https://bitbucket.org/jerlar73/soyagen-bioinformatics-workshop-2/)
+[NGS Data Workshop](https://github.com/jlaroche/Fast-GBS_V2/tree/master/NGS_Data_Workshop)
 
 ---
 ## License
