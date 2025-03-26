@@ -1,4 +1,4 @@
-#*** Fast-GBS.v2***: An Analysis Toolkit for Genotyping-by-Sequencing data
+# ***Fast-GBS.v2***: An Analysis Toolkit for Genotyping-by-Sequencing data
 
 ---
 # **Introduction** 
