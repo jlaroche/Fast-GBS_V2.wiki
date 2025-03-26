@@ -331,7 +331,6 @@ Below is an example of parameter file included in Fast-GBS pipeline. Here we sep
 ```shell
 	; MISSING DATA IMPUTATION: NO or YES
 	IMPUTATION=YES
-	
 
 ```
 ***
