@@ -531,7 +531,7 @@ Just check in the log file to see what happen during the cutadapt step. If all t
 
 [Fast-GBS Workshop](https://bitbucket.org/jerlar73/soyagen-bioinformatics-workshop-1/)
 
-[NGS data workshop](https://bitbucket.org/jerlar73/soyagen-bioinformatics-workshop-2/)
+[NGS Data Workshop](https://bitbucket.org/jerlar73/soyagen-bioinformatics-workshop-2/)
 
 ---
 ## License
